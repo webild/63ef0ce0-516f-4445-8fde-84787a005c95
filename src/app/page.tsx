@@ -64,7 +64,17 @@ const Home = () => {
         </div>
       </section>
       <footer className="bg-[#F3F4F6] py-4">
-        <LogoFooter logoSrc="/images/logo.svg" logoAlt="Logo" logoText="Your Brand" className="text-center mb-2" />
+        <LogoFooter columns={
+            [
+              {
+                title: 'Social Media',
+                items: [
+                  { label: 'Privacy Policy', onClick: () => alert('View Privacy Policy') },
+                  { label: 'Terms of Service', onClick: () => alert('View Terms') }
+                ]
+              }
+            ]
+          } />
         <GradientFooter items={
             [
               { label: 'Privacy Policy', onClick: () => alert('View Privacy Policy') },
